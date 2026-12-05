@@ -448,8 +448,16 @@ button.Tombol {
 /*Tempat Running Icon*/
 /*<------------------------------------------------------------>*/
 
-
-#Tempat-Kotak-Animasi {
+#Bungkus-Kotak-Animasi {
+    display: flex;
+    overflow-x: auto;
+    gap: 5em;
+    background-color: var(--Primary-color);
+}
+#Bungkus-Kotak-Animasi::-webkit-scrollbar { /* fitur khusus yaang tertuju pada suatu element tertentu */
+    display: none;
+}
+/* #Tempat-Kotak-Animasi {
     display: flex;
     flex-flow: row nowrap;
     background-color: var(--Primary-color);
@@ -457,26 +465,45 @@ button.Tombol {
     padding: 1em;
     gap: 10em;
     overflow: hidden; /* digunakan untuk menyembunyikan/menganggap elemen yang keluar dari ukuran layar, akan dianggap tidak ada/hilang sementara */
+    /*} */
+    
+#Tempat-Kotak-Animasi {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5em;
+    gap: 5em;
+    animation: RunningIcon 10s infinite linear;
 }
 
-.Animasi-Kotak-Program {
+/* .Animasi-Kotak-Program {
     flex-shrink: 0; /* digunakan untuk menjaga agar ukuran tetap pada semula/sudah ditentukan (agar tidak terkompres oleh area yang sempit) */
-    width: 50px;
+/*    width: 50px;
     height: 50px;
     background-color: var(--Second-color);
     padding: 0.5em;
     overflow: hidden;
-
+    
     border-radius: 1em;
-    animation: RunningIcon 10s ease-in-out 0.5s infinite alternate forwards;
+    animation: RunningIcon 10s ease-in-out 0.5s infinite alternate forwards; */
+    /*} */
+    
+.Animasi-Kotak-Program {
+    width: 50px;
+    height: 50px;
+    padding: 1em;
+    align-content: center;
+    border-radius: 2em;
+    background-color: var(--Second-color);
 }
+
 
 @keyframes RunningIcon {
     0% {
-        transform: translateX(200%);
+        transform: translate(0%);
     }
     100% {
-        transform: translateX(-700%);
+        transform: translate(-100%);
     }
 }
 
