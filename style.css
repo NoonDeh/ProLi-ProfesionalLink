@@ -249,7 +249,7 @@ figure img {
         opacity: 0;
         transform: translateX(20px);
     }
-    animation: AnimasiAtributProfil-L 5s ease-in-out 1s infinite alternate forwards;
+    animation: AnimasiAtributProfil-L 5s ease-in-out 1.5s infinite alternate forwards;
 }
 
 #Atribut-Hobby {
@@ -267,13 +267,13 @@ figure img {
     transition: 
         transform 1000ms ease-in-out,
         opacity 150ms ease-out;
-    transition-delay: random(1500ms, 3000ms);
-    
+    transition-delay: random(150ms, 300ms);
+
     @starting-style {
         opacity: 0;
         transform: translateX(-20px);
     }
-    animation: AnimasiAtributProfil-H 5s ease-in-out 1s infinite alternate forwards;
+    animation: AnimasiAtributProfil-H 5s ease-in-out 1.5s infinite alternate forwards;
 }
 
 #Atribut-Hobby svg {
@@ -592,7 +592,7 @@ Gabungan Keduanya (:not(:hover):not(:focus-within)): Berfungsi memastikan bahwa 
     opacity: 100;
     visibility: visible;
     animation: Kotak-Experience-Setelah 0.5s ease-out reverse forwards,
-    NormalScale 0.25s ease-out 0s 1 reverse forwards;
+    NormalScale 0.25s ease-in 0s 1 reverse forwards;
 }
 
 .Paket-Experience:hover {
@@ -600,7 +600,7 @@ Gabungan Keduanya (:not(:hover):not(:focus-within)): Berfungsi memastikan bahwa 
 }
 
 .Paket-Experience:not(:hover) {
-    animation: NormalScale 0.5s ease-out 0s 1 reverse forwards;
+    animation: NormalScale 0.5s ease-in 0s 1 reverse forwards;
 }
 
 @keyframes Kotak-Experience {
