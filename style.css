@@ -175,6 +175,18 @@ div#Tempat-Animasi :nth-child(4) {
     flex-direction: column;
     padding: 1em;
     gap: 1em;
+
+    transform: translateY(0px);
+    opacity: 1;
+    transition: 
+    transform 1000ms ease-out,
+    opacity 1500ms ease-out;
+    transition-delay: random(50ms, 150ms);
+
+    @starting-style {
+        transform: translateY(100px);
+        opacity: 0;
+    }
 }
 
 figure {
@@ -225,7 +237,19 @@ figure img {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    animation: AnimasiAtributProfil 5s ease-in-out 3s infinite alternate-reverse forwards;
+
+    transform: translateX(0px);
+    opacity: 1;
+    transition: 
+        transform 1000ms ease-in-out,
+        opacity 150ms ease-out;
+    transition-delay: random(150ms, 300ms);
+
+    @starting-style {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    animation: AnimasiAtributProfil-L 5s ease-in-out 1s infinite alternate forwards;
 }
 
 #Atribut-Hobby {
@@ -237,7 +261,19 @@ figure img {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    animation: AnimasiAtributProfil 5s ease-in-out 3s infinite alternate forwards;
+    
+    transform: translateX(0px);
+    opacity: 1;
+    transition: 
+        transform 1000ms ease-in-out,
+        opacity 150ms ease-out;
+    transition-delay: random(1500ms, 3000ms);
+    
+    @starting-style {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    animation: AnimasiAtributProfil-H 5s ease-in-out 1s infinite alternate forwards;
 }
 
 #Atribut-Hobby svg {
@@ -252,7 +288,16 @@ figure img {
     fill: var(--blue);
 }
 
-@keyframes AnimasiAtributProfil {
+@keyframes AnimasiAtributProfil-H {
+    0% {
+        transform: translateY(0%);
+    }
+    100% {
+        transform: translateY(-100%);
+    }
+}
+
+@keyframes AnimasiAtributProfil-L {
     0% {
         transform: translateY(0%);
     }
